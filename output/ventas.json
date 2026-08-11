@@ -1,0 +1,98 @@
+[
+  {
+    "Codigo": 501,
+    "Cliente": {
+      "Direccion": "Calle 45 #12-34",
+      "Codigo": 201,
+      "Nombre": "Laura G\u00F3mez",
+      "Correo": "laura@techstore.com",
+      "Activo": true,
+      "ClaveCifrada": "CaMacAHiYaseBWGCpx089X9YLKminP9euDvg8FSXMKk="
+    },
+    "Productos": [
+      {
+        "Producto": {
+          "Codigo": 101,
+          "Nombre": "Mouse inal\u00E1mbrico",
+          "Categoria": "Perif\u00E9ricos",
+          "Descripcion": "Mouse \u00F3ptico",
+          "PrecioVenta": 45000,
+          "StockActual": 24,
+          "StockMinimo": 10,
+          "Activo": true,
+          "Impuesto": 0.19
+        },
+        "Cantidad": 1,
+        "PrecioUnitario": 45000,
+        "Subtotal": 45000,
+        "ImpuestoLinea": 8550,
+        "TotalLinea": 53550
+      }
+    ],
+    "FechaVenta": "2026-08-11T12:44:35.3925217-05:00",
+    "Empleado": {
+      "Codigo": 301,
+      "Nombre": "Carlos Ruiz",
+      "Correo": "carlos@techstore.com",
+      "Activo": true,
+      "ClaveCifrada": "zME\u002BirCBnjq2FxneQHHsrmwdPNNdxIuRytNIHyCSL58="
+    }
+  },
+  {
+    "Codigo": 501,
+    "Cliente": {
+      "Direccion": "Cl 101",
+      "Codigo": 300,
+      "Nombre": "Oscar",
+      "Correo": "oscar@gmail.com",
+      "Activo": true,
+      "ClaveCifrada": "WZRHGrsBESr8wYFZ9sx0tPURuZgG2lmzyvWpwXPKz8U="
+    },
+    "Productos": [
+      {
+        "Producto": {
+          "Codigo": 102,
+          "Nombre": "Teclado mec\u00E1nico",
+          "Categoria": "Perif\u00E9ricos",
+          "Descripcion": "Teclado RGB",
+          "PrecioVenta": 120000,
+          "StockActual": 13,
+          "StockMinimo": 5,
+          "Activo": true,
+          "Impuesto": 0.19
+        },
+        "Cantidad": 2,
+        "PrecioUnitario": 120000,
+        "Subtotal": 240000,
+        "ImpuestoLinea": 45600,
+        "TotalLinea": 285600
+      },
+      {
+        "Producto": {
+          "Codigo": 103,
+          "Nombre": "Monitor 24\u0022",
+          "Categoria": "Pantallas",
+          "Descripcion": "Monitor Full HD",
+          "PrecioVenta": 250000,
+          "StockActual": 7,
+          "StockMinimo": 3,
+          "Activo": true,
+          "Impuesto": 0.19
+        },
+        "Cantidad": 1,
+        "PrecioUnitario": 250000,
+        "Subtotal": 250000,
+        "ImpuestoLinea": 47500,
+        "TotalLinea": 297500
+      }
+    ],
+    "FechaVenta": "2026-08-11T12:46:02.5094578-05:00",
+    "Empleado": {
+      "Codigo": 301,
+      "Nombre": "Carlos Ruiz",
+      "Correo": "carlos@techstore.com",
+      "Activo": true,
+      "ClaveCifrada": "zME\u002BirCBnjq2FxneQHHsrmwdPNNdxIuRytNIHyCSL58="
+    }
+  }
+]

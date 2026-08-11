@@ -1,0 +1,26 @@
+[
+  {
+    "Direccion": "Calle 45 #12-34",
+    "Codigo": 201,
+    "Nombre": "Laura G\u00F3mez",
+    "Correo": "laura@techstore.com",
+    "Activo": true,
+    "ClaveCifrada": "CaMacAHiYaseBWGCpx089X9YLKminP9euDvg8FSXMKk="
+  },
+  {
+    "Direccion": "Carrera 10 #5-67",
+    "Codigo": 202,
+    "Nombre": "Juan P\u00E9rez",
+    "Correo": "juan@techstore.com",
+    "Activo": true,
+    "ClaveCifrada": "jQy1RgG/7M5oQO/4wrCk\u002By1eUs/HdUmX0pAusjBvwnU="
+  },
+  {
+    "Direccion": "Cl 101",
+    "Codigo": 300,
+    "Nombre": "Oscar",
+    "Correo": "oscar@gmail.com",
+    "Activo": true,
+    "ClaveCifrada": "WZRHGrsBESr8wYFZ9sx0tPURuZgG2lmzyvWpwXPKz8U="
+  }
+]

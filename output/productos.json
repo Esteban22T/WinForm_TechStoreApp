@@ -1,0 +1,35 @@
+[
+  {
+    "Codigo": 101,
+    "Nombre": "Mouse inal\u00E1mbrico",
+    "Categoria": "Perif\u00E9ricos",
+    "Descripcion": "Mouse \u00F3ptico",
+    "PrecioVenta": 45000,
+    "StockActual": 24,
+    "StockMinimo": 10,
+    "Activo": true,
+    "Impuesto": 0.19
+  },
+  {
+    "Codigo": 102,
+    "Nombre": "Teclado mec\u00E1nico",
+    "Categoria": "Perif\u00E9ricos",
+    "Descripcion": "Teclado RGB",
+    "PrecioVenta": 120000,
+    "StockActual": 13,
+    "StockMinimo": 5,
+    "Activo": true,
+    "Impuesto": 0.19
+  },
+  {
+    "Codigo": 103,
+    "Nombre": "Monitor 24\u0022",
+    "Categoria": "Pantallas",
+    "Descripcion": "Monitor Full HD",
+    "PrecioVenta": 250000,
+    "StockActual": 7,
+    "StockMinimo": 3,
+    "Activo": true,
+    "Impuesto": 0.19
+  }
+]

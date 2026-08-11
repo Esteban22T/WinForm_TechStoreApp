@@ -1,0 +1,15 @@
+C:\Users\Oangu\Downloads\TechStoreApp\bin\Debug\net8.0-windows\TechStoreApp.exe
+C:\Users\Oangu\Downloads\TechStoreApp\bin\Debug\net8.0-windows\TechStoreApp.deps.json
+C:\Users\Oangu\Downloads\TechStoreApp\bin\Debug\net8.0-windows\TechStoreApp.runtimeconfig.json
+C:\Users\Oangu\Downloads\TechStoreApp\bin\Debug\net8.0-windows\TechStoreApp.dll
+C:\Users\Oangu\Downloads\TechStoreApp\bin\Debug\net8.0-windows\TechStoreApp.pdb
+C:\Users\Oangu\Downloads\TechStoreApp\obj\Debug\net8.0-windows\TechStoreApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oangu\Downloads\TechStoreApp\obj\Debug\net8.0-windows\TechStoreApp.AssemblyInfoInputs.cache
+C:\Users\Oangu\Downloads\TechStoreApp\obj\Debug\net8.0-windows\TechStoreApp.AssemblyInfo.cs
+C:\Users\Oangu\Downloads\TechStoreApp\obj\Debug\net8.0-windows\TechStoreApp.csproj.CoreCompileInputs.cache
+C:\Users\Oangu\Downloads\TechStoreApp\obj\Debug\net8.0-windows\TechStoreApp.sourcelink.json
+C:\Users\Oangu\Downloads\TechStoreApp\obj\Debug\net8.0-windows\TechStoreApp.dll
+C:\Users\Oangu\Downloads\TechStoreApp\obj\Debug\net8.0-windows\refint\TechStoreApp.dll
+C:\Users\Oangu\Downloads\TechStoreApp\obj\Debug\net8.0-windows\TechStoreApp.pdb
+C:\Users\Oangu\Downloads\TechStoreApp\obj\Debug\net8.0-windows\TechStoreApp.genruntimeconfig.cache
+C:\Users\Oangu\Downloads\TechStoreApp\obj\Debug\net8.0-windows\ref\TechStoreApp.dll
